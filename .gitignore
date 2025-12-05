@@ -1,0 +1,78 @@
+# Python bytecode, caches and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+eggs/
+.eggs/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+wheelhouse/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.Python
+
+# Editor / IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints
+
+# Testing / coverage
+.pytest_cache/
+coverage.xml
+htmlcov/
+.coverage
+.coverage.*
+
+# Type checkers / caches
+.mypy_cache/
+.pyre/
+.pytype/
+
+# Logs and runtime files
+*.log
+*.pid
+*.seed
+
+# Environment and secret files
+.env
+.env.*
+secrets.toml
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Build/artifacts
+*.tgz
+*.zip
+
+# SQLite / local DBs
+*.sqlite3
+*.db
+
+# Ignore generated data / outputs
+data/
+outputs/
+models/
+figures/
